@@ -2,11 +2,6 @@
 
 A calm live page for long Claude Code tasks: the agent's steps as one map, from done to now to next. **Edit a step, add a follow-up, or override a decision, and the running agent follows at its next step.**
 
-<p>
-  <img src="docs/desktop-light.png" width="62%" alt="Status page in light mode">
-  <img src="docs/phone-dark.png" width="30%" alt="Status page on a phone in dark mode">
-</p>
-
 ## Install
 
 ```bash
