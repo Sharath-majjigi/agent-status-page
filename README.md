@@ -10,6 +10,8 @@
 
 No more TL;DRs. You watch it work, and steer it while it does.
 
+▶ **[Watch the 45-second demo on X](https://x.com/majjigii/status/2129240390444433629)**
+
 <p>
   <img src="docs/desktop-light.png" width="62%" alt="Status page in light mode">
   <img src="docs/phone-dark.png" width="30%" alt="Status page on a phone in dark mode">
