@@ -1,6 +1,14 @@
 # Status Page for Claude Code
 
-A calm live page for long Claude Code tasks: the agent's steps as one map, from done to now to next. **Edit a step, add a follow-up, or override a decision, and the running agent follows at its next step.**
+**The problem:** you give Claude a long task. Then you either read every line it prints, or wait until the end and ask "TL;DR?". Either way, you find out what it decided after it's too late to say no.
+
+**What this is:** a live page for the task. One glance shows:
+
+- **what's done, what it's doing now, and what's next**, on one map;
+- **every decision it made, and why**. Disagree? Change it on the page, and Claude follows at its next step;
+- **what came out** when it's done, in one line, with a button to open it.
+
+No more TL;DRs. You watch it work, and steer it while it does.
 
 <p>
   <img src="docs/desktop-light.png" width="62%" alt="Status page in light mode">
